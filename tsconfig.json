@@ -7,8 +7,7 @@
     "strictNullChecks": true,
     "strictFunctionTypes": true,
     "declaration": false,
-    "baseUrl": "./src",
-    "moduleResolution": "Node",
+    "moduleResolution": "Bundler",
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
@@ -16,14 +15,14 @@
     "resolveJsonModule": true,
     "types": ["vitest/globals"],
     "paths": {
-      "@abstracts": ["./abstracts"],
-      "@abstracts/*": ["./abstracts/*"],
-      "@figures": ["./figures"],
-      "@figures/*": ["./figures/*"],
-      "@types": ["./types"],
-      "@types/*": ["./types/*"],
-      "@utilities": ["./utilities"],
-      "@utilities/*": ["./utilities/*"]
+      "@abstracts": ["./src/abstracts"],
+      "@abstracts/*": ["./src/abstracts/*"],
+      "@figures": ["./src/figures"],
+      "@figures/*": ["./src/figures/*"],
+      "@types": ["./src/types"],
+      "@types/*": ["./src/types/*"],
+      "@utilities": ["./src/utilities"],
+      "@utilities/*": ["./src/utilities/*"]
     }
   },
   "include": ["src/**/*"],
