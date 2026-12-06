@@ -1,5 +1,13 @@
 # geometric-library
 
+> ⚠️ **Deprecated:** this was mainly a project for learning geometry and math. It is no longer maintained and has known bugs that will not be fixed.
+>
+> Recommended alternatives:
+>
+> - [@flatten-js/core](https://www.npmjs.com/package/@flatten-js/core) for points, lines, segments, arcs, circles, polygons and intersections.
+> - [bezier-js](https://www.npmjs.com/package/bezier-js) for quadratic and cubic Bézier curves.
+> - [svgpath](https://www.npmjs.com/package/svgpath) and [svg-path-bbox](https://www.npmjs.com/package/svg-path-bbox) for SVG path transforms, arc conversion and bounding boxes.
+
 A Node based, visually agnostic implementation of geometric functions, both abstract and finite.
 
 ## Prerequisites
