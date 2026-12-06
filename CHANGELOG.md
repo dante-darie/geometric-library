@@ -1,3 +1,9 @@
+## [1.6.5](https://github.com/dante-darie/geometric-library/compare/v1.6.4...v1.6.5) (2026-12-06)
+
+### Bug Fixes
+
+* deprecation notice ([3a2a6ed](https://github.com/dante-darie/geometric-library/commit/3a2a6eda59e7310bd81906b55ac2f1b00c15e7b4))
+
 ## [1.6.4](https://github.com/dante-darie/geometric-library/compare/v1.6.3...v1.6.4) (2026-06-09)
 
 
